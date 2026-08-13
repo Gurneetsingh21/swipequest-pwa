@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables and private keys
+.env
+.env.*
+!.env.example
+
+# Build and hosting files
+dist/
+.vercel/
+.netlify/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

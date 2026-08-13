@@ -1,0 +1,20 @@
+[
+{"id":1,"category":"Science","difficulty":"Easy","statement":"Lightning is hotter than the surface of the Sun.","answer":true},
+{"id":2,"category":"Geography","difficulty":"Easy","statement":"The capital city of Australia is Sydney.","answer":false},
+{"id":3,"category":"History","difficulty":"Medium","statement":"The printing press was invented before the telescope.","answer":true},
+{"id":4,"category":"Nature","difficulty":"Easy","statement":"Bats are completely blind.","answer":false},
+{"id":5,"category":"Technology","difficulty":"Medium","statement":"The first iPhone was released in 2007.","answer":true},
+{"id":6,"category":"Space","difficulty":"Easy","statement":"Venus is the closest planet to the Sun.","answer":false},
+{"id":7,"category":"Animals","difficulty":"Medium","statement":"An octopus has three hearts.","answer":true},
+{"id":8,"category":"Food","difficulty":"Easy","statement":"Peanuts grow on trees.","answer":false},
+{"id":9,"category":"Language","difficulty":"Medium","statement":"The word “alphabet” comes from the first two Greek letters.","answer":true},
+{"id":10,"category":"Human Body","difficulty":"Medium","statement":"The human body has four lungs.","answer":false},
+{"id":11,"category":"Geography","difficulty":"Medium","statement":"Africa is the only continent located in all four hemispheres.","answer":true},
+{"id":12,"category":"Science","difficulty":"Easy","statement":"Sound travels faster through water than through air.","answer":true},
+{"id":13,"category":"History","difficulty":"Easy","statement":"The Great Wall of China is visible from the Moon with the naked eye.","answer":false},
+{"id":14,"category":"Nature","difficulty":"Medium","statement":"A group of flamingos is called a flamboyance.","answer":true},
+{"id":15,"category":"Technology","difficulty":"Easy","statement":"HTML is a programming language.","answer":false},
+{"id":16,"category":"Space","difficulty":"Medium","statement":"A day on Venus is longer than a year on Venus.","answer":true},
+{"id":17,"category":"Animals","difficulty":"Easy","statement":"Dolphins are fish.","answer":false},
+{"id":18,"category":"Food","difficulty":"Medium","statement":"White chocolate contains no cocoa solids.","answer":true}
+]

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09091b">
+  <meta name="description" content="Swipe right for true and left for false in this offline arcade trivia PWA.">
+  <title>SwipeQuest | Arcade Trivia</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="SwipeQuest home"><span class="brand-icon">S</span><span><strong>SWIPE</strong><em>QUEST</em></span></a>
+      <div class="top-actions">
+        <button class="icon-btn" id="sound-btn" type="button" aria-label="Turn sound off" aria-pressed="true">♪</button>
+        <button class="install-btn" id="install-btn" type="button" hidden>Install</button>
+      </div>
+    </header>
+    <main>
+      <section class="screen start-screen is-active" id="start-screen" aria-labelledby="game-title">
+        <div class="start-copy">
+          <p class="eyebrow">QUICK THINKING. BIG STREAKS.</p>
+          <h1 id="game-title">TRUST YOUR<br><span>FIRST INSTINCT.</span></h1>
+          <p>Swipe through rapid-fire trivia. Build your multiplier, chase a perfect run, and beat your best score.</p>
+        </div>
+        <div class="start-card arcade-border">
+          <div class="mode-pill">CLASSIC RUN</div>
+          <div class="deck-preview" aria-hidden="true"><div class="preview-card back-two"></div><div class="preview-card back-one"></div><div class="preview-card front-card"><span>?</span><strong>TRUE<br>OR<br>FALSE</strong></div></div>
+          <button class="play-btn" id="play-btn" type="button"><span>▶</span> START GAME</button>
+          <p class="gesture-note"><span>←</span> False &nbsp; · &nbsp; True <span>→</span></p>
+        </div>
+        <div class="record-strip">
+          <div><span>HIGH SCORE</span><strong id="home-high-score">0</strong></div>
+          <div><span>BEST STREAK</span><strong id="home-best-streak">0</strong></div>
+          <div><span>DECK</span><strong>10 CARDS</strong></div>
+        </div>
+      </section>
+      <section class="screen game-screen" id="game-screen" aria-labelledby="question-text">
+        <div class="hud">
+          <div class="hud-item"><span>SCORE</span><strong id="score">0000</strong></div>
+          <div class="progress-wrap"><span id="progress-text">1 / 10</span><div class="progress-track"><div id="progress-bar"></div></div></div>
+          <div class="hud-item align-right"><span>STREAK</span><strong><b>×</b><span id="streak">0</span></strong></div>
+        </div>
+        <div class="combo-message" id="combo-message" aria-live="polite"></div>
+        <div class="card-stage" id="card-stage">
+          <div class="answer-stamp false-stamp" id="false-stamp">FALSE</div><div class="answer-stamp true-stamp" id="true-stamp">TRUE</div>
+          <article class="trivia-card arcade-border" id="trivia-card">
+            <div class="card-topline"><span id="category">SCIENCE</span><span id="difficulty">● EASY</span></div>
+            <div class="question-number" id="question-number">01</div>
+            <h2 id="question-text">Loading question…</h2>
+            <p class="drag-hint">DRAG OR USE THE BUTTONS</p>
+          </article>
+        </div>
+        <div class="answer-controls">
+          <button class="answer-btn false-btn" id="false-btn" type="button"><span>✕</span><strong>FALSE</strong><small>SWIPE LEFT</small></button>
+          <button class="answer-btn true-btn" id="true-btn" type="button"><span>✓</span><strong>TRUE</strong><small>SWIPE RIGHT</small></button>
+        </div>
+      </section>
+      <section class="screen result-screen" id="result-screen" aria-labelledby="result-title">
+        <div class="result-panel arcade-border">
+          <p class="eyebrow">RUN COMPLETE</p><div class="trophy" aria-hidden="true">★</div><h2 id="result-title">NICE RUN!</h2><p id="result-message">Your instincts were sharp.</p>
+          <div class="final-score"><span>FINAL SCORE</span><strong id="final-score">0</strong><em id="new-record" hidden>NEW HIGH SCORE!</em></div>
+          <div class="result-stats"><div><strong id="accuracy">0%</strong><span>ACCURACY</span></div><div><strong id="correct-count">0/10</strong><span>CORRECT</span></div><div><strong id="final-streak">0</strong><span>BEST STREAK</span></div></div>
+          <div class="answer-review" id="answer-review"></div>
+          <button class="play-btn" id="play-again-btn" type="button"><span>↻</span> PLAY AGAIN</button><button class="home-btn" id="home-btn" type="button">BACK TO HOME</button>
+        </div>
+      </section>
+    </main>
+    <footer><span id="network-status">● ONLINE</span><span>SWIPEQUEST v1.0</span></footer>
+  </div>
+  <div class="feedback" id="feedback" role="status" aria-live="assertive"></div>
+</body>
+</html>
